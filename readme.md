@@ -96,7 +96,7 @@ CREATE DATABASE movie_watchlist;
 Create a `.env` file in root folder:
 
 ```
-DB_NAME=movie_watchlist
+DB_NAME=movie_watchlist_db
 DB_USER=your_username
 DB_PASSWORD=your_password
 DB_HOST=localhost
